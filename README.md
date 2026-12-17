@@ -4,7 +4,6 @@
 
 > **Project status: Early alpha / community port.** This project implements the core account-check, LIVE-room, heartbeat, and OBS-control workflow. It is not yet a feature-complete replacement for TikTok Studio Rust v1.6.4 or the original Windows application.
 
-![Application preview](assets/reference/app-preview.png)
 
 ## Overview
 
